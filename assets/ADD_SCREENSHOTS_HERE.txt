@@ -1,0 +1,1 @@
+Copy DASHBOARD.png, ROOM_LIST.png, RESERVATIONS.png, HOUSEKEEPING_VIEW.png, GET.png and TABLES.png into this folder from your existing project's documentation/Screenshot folder.

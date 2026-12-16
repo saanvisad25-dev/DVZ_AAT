@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A project showcase for the Hotel Room Reservation and Housekeeping System." />
+  <title>Hotel Management System | Skill Lab Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">H</span><span>Stay<span class="brand-light">Suite</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">Overview</a><a href="#modules">Modules</a><a href="#technology">Technology</a>
+      <a href="#architecture">Architecture</a><a href="#gallery">Gallery</a><a href="#apis">APIs</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/saanvisad25-dev/HotelManagementSystem" target="_blank" rel="noreferrer">View GitHub ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> SKILL LAB · PROJECT SHOWCASE</div>
+        <h1>Hotel Room Reservation<br><em>& Housekeeping System</em></h1>
+        <p class="hero-copy">A web-based hotel operations platform designed to bring room management, guest records, reservations and housekeeping activities together in one place.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Explore the project <span>↓</span></a>
+          <a class="button button-secondary" href="https://github.com/saanvisad25-dev/HotelManagementSystem" target="_blank" rel="noreferrer">Source code ↗</a>
+        </div>
+        <div class="hero-meta"><span>FULL-STACK WEB APPLICATION</span><span class="meta-dot"></span><span>ANGULAR · SPRING BOOT · MYSQL</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative hotel dashboard illustration">
+        <div class="art-window">
+          <div class="art-top"><span></span><span></span><span></span><b>HOTEL OPERATIONS</b></div>
+          <div class="art-body">
+            <div class="art-sidebar"><i></i><i></i><i></i><i></i></div>
+            <div class="art-main">
+              <div class="art-heading">Overview <small>Today at a glance</small></div>
+              <div class="art-stats"><div><small>ROOMS</small><strong>管理</strong><span>Management</span></div><div><small>GUESTS</small><strong>01</strong><span>Records</span></div></div>
+              <div class="art-booking"><div class="booking-line"></div><div class="booking-line short"></div><div class="booking-line"></div><div class="booking-pill">RESERVATION FLOW</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card"><span class="float-icon">✦</span><div><b>Connected system</b><small>Frontend · Backend · Database</small></div></div>
+      </div>
+      <div class="hero-bottom"><span>01 / PROJECT OVERVIEW</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-label">01 — THE PROJECT</div>
+      <div class="intro-grid">
+        <h2>One platform.<br><em>Connected operations.</em></h2>
+        <div><p class="lead">The Hotel Room Reservation and Housekeeping System is a full-stack application developed to support key day-to-day hotel activities.</p><p>It brings together room and room-type management, guest information, reservation handling, check-in/check-out actions and housekeeping task tracking. The application uses an Angular frontend, Spring Boot REST APIs and a MySQL database.</p></div>
+      </div>
+      <div class="stats-row">
+        <div><strong>05</strong><span>Core database tables</span></div><div><strong>05</strong><span>Application modules</span></div><div><strong>03</strong><span>Main technology layers</span></div><div><strong>04</strong><span>API methods tested</span></div>
+      </div>
+    </section>
+
+    <section class="modules section" id="modules">
+      <div class="section-label">02 — APPLICATION MODULES</div>
+      <div class="section-heading"><h2>What the system <em>can do</em></h2><p>The application is organized into connected modules, each supporting a part of hotel operations.</p></div>
+      <div class="module-grid">
+        <article class="module-card"><span class="module-no">01</span><div class="module-icon">▦</div><h3>Room Types</h3><p>Manage room categories, descriptions, base rates and maximum occupancy.</p></article>
+        <article class="module-card"><span class="module-no">02</span><div class="module-icon">⌂</div><h3>Rooms</h3><p>Maintain room numbers, floors, room types, active status and room availability states.</p></article>
+        <article class="module-card"><span class="module-no">03</span><div class="module-icon">♙</div><h3>Guests</h3><p>Store and manage guest profiles, contact information and identification details.</p></article>
+        <article class="module-card"><span class="module-no">04</span><div class="module-icon">▤</div><h3>Reservations</h3><p>Create and manage bookings, view reservation details and perform check-in/check-out actions.</p></article>
+        <article class="module-card"><span class="module-no">05</span><div class="module-icon">✧</div><h3>Housekeeping</h3><p>View cleaning tasks, assign staff and update task statuses and remarks.</p></article>
+      </div>
+    </section>
+
+    <section class="technology section" id="technology">
+      <div class="section-label">03 — TECHNOLOGY STACK</div>
+      <div class="section-heading"><h2>Built with the <em>right tools</em></h2><p>A layered full-stack implementation with a separate frontend, backend and relational database.</p></div>
+      <div class="tech-grid">
+        <div class="tech-card"><div class="tech-symbol angular">A</div><div><h3>Angular</h3><p>Frontend framework</p><small>TypeScript · HTML · CSS</small></div></div>
+        <div class="tech-card"><div class="tech-symbol java">J</div><div><h3>Java 21 + Spring Boot</h3><p>Backend and REST APIs</p><small>Spring Data / application services</small></div></div>
+        <div class="tech-card"><div class="tech-symbol mysql">▤</div><div><h3>MySQL</h3><p>Relational database</p><small>Tables · Primary keys · Foreign keys</small></div></div>
+        <div class="tech-card"><div class="tech-symbol postman">↗</div><div><h3>Postman</h3><p>API testing</p><small>GET · POST · PUT · DELETE</small></div></div>
+        <div class="tech-card"><div class="tech-symbol git">⌘</div><div><h3>Git + GitHub</h3><p>Version control</p><small>Source code and collaboration</small></div></div>
+        <div class="tech-card"><div class="tech-symbol tools">⌁</div><div><h3>VS Code + Workbench</h3><p>Development tools</p><small>Code editing · Database inspection</small></div></div>
+      </div>
+    </section>
+
+    <section class="architecture section" id="architecture">
+      <div class="section-label">04 — SYSTEM ARCHITECTURE</div>
+      <div class="section-heading"><h2>How the pieces <em>work together</em></h2><p>The Angular client communicates with Spring Boot endpoints. The backend connects to MySQL to read and persist application data.</p></div>
+      <div class="architecture-flow">
+        <div class="arch-box"><span class="arch-tag">CLIENT LAYER</span><div class="arch-icon">◫</div><h3>Angular Frontend</h3><p>Pages, forms, lists and user interactions</p><small>localhost:4200</small></div>
+        <div class="flow-arrow"><span>HTTP / REST</span><b>⟶</b></div>
+        <div class="arch-box"><span class="arch-tag">APPLICATION LAYER</span><div class="arch-icon">⌘</div><h3>Spring Boot Backend</h3><p>REST controllers and application logic</p><small>localhost:9999</small></div>
+        <div class="flow-arrow"><span>SQL / JPA</span><b>⟶</b></div>
+        <div class="arch-box"><span class="arch-tag">DATA LAYER</span><div class="arch-icon">▤</div><h3>MySQL Database</h3><p>Relational tables and stored records</p><small>hotel_management</small></div>
+      </div>
+      <div class="architecture-note"><span>✓</span> Frontend-to-backend connectivity was tested, including creating a guest through the frontend and verifying the record in MySQL.</div>
+    </section>
+
+    <section class="database section" id="database">
+      <div class="section-label">05 — DATABASE DESIGN</div>
+      <div class="database-grid">
+        <div><h2>Structured data.<br><em>Clear relationships.</em></h2><p>The MySQL database is named <code>hotel_management</code> and contains five main tables connected through primary and foreign keys.</p>
+          <ul class="table-list"><li><span>01</span><b>room_type</b><small>Room category details</small></li><li><span>02</span><b>room</b><small>Individual hotel rooms</small></li><li><span>03</span><b>guest</b><small>Guest information</small></li><li><span>04</span><b>reservation</b><small>Booking records</small></li><li><span>05</span><b>housekeeping_task</b><small>Cleaning and task records</small></li></ul>
+        </div>
+        <div class="erd-panel"><div class="erd-header"><span>DATABASE RELATIONSHIPS</span><span>5 TABLES</span></div>
+          <div class="erd-map">
+            <div class="erd-node node-roomtype"><b>room_type</b><small>PK room_type_id</small></div>
+            <div class="erd-node node-room"><b>room</b><small>PK room_id · FK room_type_id</small></div>
+            <div class="erd-node node-guest"><b>guest</b><small>PK guest_id</small></div>
+            <div class="erd-node node-res"><b>reservation</b><small>PK reservation_id · FK guest_id, room_id</small></div>
+            <div class="erd-node node-house"><b>housekeeping_task</b><small>PK task_id · FK room_id</small></div>
+            <div class="erd-lines">1 ───── *<br>1 ───── *<br>1 ───── *</div>
+          </div>
+          <p class="erd-caption">Simplified relationship overview. See the actual ER diagram in the project repository.</p>
+          <a class="text-link" href="https://github.com/saanvisad25-dev/HotelManagementSystem/blob/main/documentation/ER-diagram.png" target="_blank" rel="noreferrer">Open full ER diagram ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="api section" id="apis">
+      <div class="section-label">06 — BACKEND & API TESTING</div>
+      <div class="section-heading"><h2>REST APIs & <em>verification</em></h2><p>The backend exposes resource endpoints for the main application modules. API operations were tested using Postman.</p></div>
+      <div class="api-layout">
+        <div class="endpoint-list">
+          <div><span class="method get">GET</span><code>/api/room-types</code></div>
+          <div><span class="method get">GET</span><code>/api/rooms</code></div>
+          <div><span class="method post">POST</span><code>/api/guests</code></div>
+          <div><span class="method put">PUT</span><code>/api/reservations</code></div>
+          <div><span class="method delete">DELETE</span><code>Resource operations</code></div>
+          <p>Documented API modules: <code>/api/room-types</code>, <code>/api/rooms</code>, <code>/api/guests</code>, <code>/api/reservations</code> and <code>/api/housekeeping-tasks</code>.</p>
+        </div>
+        <div class="api-summary"><div class="api-big">4<span>HTTP METHODS</span></div><div class="api-methods"><span>GET <b>Read</b></span><span>POST <b>Create</b></span><span>PUT <b>Update</b></span><span>DELETE <b>Delete / status</b></span></div><div class="api-foot">Tested with Postman · Evidence screenshots included in repository</div></div>
+      </div>
+    </section>
+    <section class="gallery section" id="gallery">
+      <div class="section-label">07 — PROJECT GALLERY</div>
+      <div class="section-heading"><h2>Project <em>screenshots</em></h2><p>Application and testing evidence from the Skill Lab project, including the Angular frontend, API testing and MySQL database.</p></div>
+      <div class="gallery-grid">
+        <figure><img src="assets/DASHBOARD.png" alt="Dashboard screenshot" onerror="this.parentElement.classList.add('missing');this.style.display='none'"><div class="placeholder">ADD DASHBOARD.PNG</div><figcaption>Application Dashboard</figcaption></figure>
+        <figure><img src="assets/ROOM_LIST.png" alt="Room list screenshot" onerror="this.parentElement.classList.add('missing');this.style.display='none'"><div class="placeholder">ADD ROOM_LIST.PNG</div><figcaption>Room Management</figcaption></figure>
+        <figure><img src="assets/RESERVATION_LIST.png" alt="Reservations screenshot" onerror="this.parentElement.classList.add('missing');this.style.display='none'"><div class="placeholder">ADD RESERVATION_LIST.PNG</div><figcaption>Reservations</figcaption></figure>
+        <figure><img src="assets/HOUSEKEEPING_VIEW.png" alt="Housekeeping screenshot" onerror="this.parentElement.classList.add('missing');this.style.display='none'"><div class="placeholder">ADD HOUSEKEEPING_VIEW.PNG</div><figcaption>Housekeeping</figcaption></figure>
+        <figure><img src="assets/GET.png" alt="Postman GET screenshot" onerror="this.parentElement.classList.add('missing');this.style.display='none'"><div class="placeholder">ADD GET.PNG</div><figcaption>API Testing — GET (Postman)</figcaption></figure>
+        <figure><img src="assets/TABLES.png" alt="Database tables screenshot" onerror="this.parentElement.classList.add('missing');this.style.display='none'"><div class="placeholder">ADD TABLES.PNG</div><figcaption>MySQL Database Tables</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="journey section">
+      <div class="section-label">08 — DEVELOPMENT JOURNEY</div>
+      <div class="section-heading"><h2>From setup to <em>working application</em></h2><p>The project was developed through a sequence of setup, implementation, integration, testing and documentation activities.</p></div>
+      <div class="timeline">
+        <div><span>01</span><section><h3>Environment & project setup</h3><p>Prepared the development environment and organized the Angular, Spring Boot and database project folders.</p></section></div>
+        <div><span>02</span><section><h3>Database design</h3><p>Created the MySQL schema, sample data, table relationships and ER diagram.</p></section></div>
+        <div><span>03</span><section><h3>Backend development</h3><p>Configured Spring Boot, entities, database connectivity and REST API modules.</p></section></div>
+        <div><span>04</span><section><h3>Frontend development</h3><p>Built the Angular modules for rooms, room types, guests, reservations and housekeeping.</p></section></div>
+        <div><span>05</span><section><h3>Integration & testing</h3><p>Connected the frontend to the backend and database, and tested API operations using Postman.</p></section></div>
+        <div><span>06</span><section><h3>Documentation & version control</h3><p>Prepared screenshots and README documentation, then pushed the project to GitHub.</p></section></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="section-label">THE PROJECT</div>
+      <h2>Thank you for<br><em>exploring our work.</em></h2>
+      <p>Hotel Room Reservation and Housekeeping System · Skill Lab Project</p>
+      <a class="button button-primary" href="https://github.com/saanvisad25-dev/HotelManagementSystem" target="_blank" rel="noreferrer">Explore source code ↗</a>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">H</span><span>Stay<span class="brand-light">Suite</span></span></a><span>Skill Lab Project Showcase</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
